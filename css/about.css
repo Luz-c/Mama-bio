@@ -1,0 +1,146 @@
+/* Styles spécifiques à la page À propos */
+
+/* About Content */
+.about-content {
+  padding: 80px 0;
+}
+
+.what-we-do,
+.mission-values {
+  margin-bottom: 80px;
+}
+
+.what-we-do h2,
+.mission h2,
+.values h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--green-color);
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.service-card {
+  background: var(--beige-color);
+  padding: 2.5rem 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px var(--shadow-color);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.service-card i {
+  font-size: 3rem;
+  color: var(--green-color);
+  margin-bottom: 1.5rem;
+}
+
+.service-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 1rem;
+}
+
+.service-card p {
+  color: var(--text-color);
+  font-size: 1rem;
+}
+
+/* Mission and Values */
+.mission-values {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.mission,
+.values {
+  background: var(--beige-color);
+  padding: 3rem 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 5px 20px var(--shadow-color);
+}
+
+.mission h2,
+.values h2 {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.mission p {
+  text-align: left;
+  margin-bottom: 0;
+  font-size: 1.1rem;
+  color: var(--text-color);
+  max-width: 800px;
+}
+
+.values-list {
+  margin-top: 1.5rem;
+}
+
+.value-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.value-item i {
+  font-size: 1.5rem;
+  color: var(--green-color);
+  margin-top: 0.2rem;
+}
+
+.value-item h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.value-item p {
+  color: var(--text-color);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .mission-values {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .what-we-do h2,
+  .mission h2,
+  .values h2 {
+    font-size: 2rem;
+  }
+
+  .mission,
+  .values {
+    padding: 2rem 1.5rem;
+  }
+}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama Bio - Contactez-nous</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo"><i class='bx bx-basket'></i>Mama Bio</a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+        <ul class="navbar">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="produits.html">Catégories</a></li>
+            <li><a href="gallery.html">Produits</a></li>
+            <li><a href="about.html">À propos</a></li>
+        </ul>
+        <a href="contact.html" class="btn">Contactez-nous</a>
+    </header>
+
+    <!-- Contact Methods -->
+    <section class="contact-methods-section">
+        <div class="container">
+            <div class="section-header" style="text-align: center; margin-bottom: 2rem;">
+                <h2 style="font-size: 2.5rem; font-weight: 700; color: var(--text-color); margin-bottom: 1rem; padding-top: 2rem;">Comment nous joindre ?</h2>
+                <p style="color: #666; font-size: 1.1rem;">Choisissez le moyen qui vous convient le mieux</p>
+            </div>
+            
+            <div class="contact-methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class='bx bxl-whatsapp'></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Contactez-nous directement sur WhatsApp pour une réponse rapide et personnalisée.</p>
+                    <a href="https://wa.me/22966903409?text=Bonjour%20Mama%20Bio%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20vos%20produits%20naturels" class="method-action">
+                        <i class='bx bxl-whatsapp'></i>
+                        <span>Écrire maintenant</span>
+                    </a>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class='bx bx-phone'></i>
+                    </div>
+                    <h3>Téléphone</h3>
+                    <p>Appelez-nous pour un conseil personnalisé sur nos produits et votre routine beauté.</p>
+                    <a href="tel:+22966903409" class="method-action">
+                        <i class='bx bx-phone'></i>
+                        <span>+229 66 90 34 09</span>
+                    </a>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">
+                        <i class='bx bx-envelope'></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Envoyez-nous un email détaillé, nous vous répondrons dans les 24 heures.</p>
+                    <a href="mailto:contact@mamabio.com" class="method-action">
+                        <i class='bx bx-envelope'></i>
+                        <span>contact@mamabio.com</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Envoyez-nous un message</h2>
+                    <p>Remplissez le formulaire ci-dessous et nous vous recontacterons rapidement</p>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="prenom" name="prenom" placeholder=" " required>
+                            <label for="prenom">Prénom</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="nom" name="nom" placeholder=" " required>
+                            <label for="nom">Nom</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Adresse email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="telephone" name="telephone" placeholder=" ">
+                            <label for="telephone">Téléphone (optionnel)</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <input type="text" id="sujet" name="sujet" placeholder=" " required>
+                        <label for="sujet">Sujet de votre message</label>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <textarea id="message" name="message" placeholder=" " required></textarea>
+                        <label for="message">Votre message</label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class='bx bx-send'></i>
+                        Envoyer le message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Questions fréquentes</h2>
+                <p>Trouvez rapidement les réponses à vos questions</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Vos produits sont-ils vraiment 100% naturels ?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui, tous nos produits sont formulés à partir d'ingrédients 100% naturels, sans parabènes, sulfates ou conservateurs chimiques. Nous privilégions les huiles végétales, beurres naturels et extraits de plantes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Combien de temps pour recevoir ma commande ?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nous livrons dans tout le Bénin sous 24-48h pour Cotonou et environs, et 2-3 jours pour les autres villes. La livraison est gratuite à partir de 15 000 FCFA d'achat.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Puis-je utiliser vos produits si j'ai la peau sensible ?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolument ! Nos formulations douces conviennent à tous types de peau, y compris les peaux sensibles. Nous recommandons toujours de faire un test sur une petite zone avant la première utilisation.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Proposez-vous des conseils personnalisés ?</span>
+                        <i class='bx bx-chevron-down'></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui ! Contactez-nous sur WhatsApp ou par téléphone pour recevoir des conseils personnalisés selon votre type de peau et vos besoins spécifiques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer" id="footer">
+        <div class="footer-box">
+            <a href="#" class="logo"><i class='bx bx-basket'></i>Mama Bio</a>
+            <p>Chez Mama Bio, nous sommes passionnés par la création de produits cosmétiques bio de haute qualité.</p>
+            <div class="social">
+                <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                <a href="#" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            </div>
+        </div>
+        <div class="footer-box">
+            <h2>Catégories</h2>
+            <a href="produits.html#categories">Soin de visage</a>
+            <a href="produits.html#categories">Soin de cheveux</a>
+            <a href="produits.html#categories">Soin du corps</a>
+            <a href="produits.html#categories">Produits bio</a>
+        </div>
+        <div class="footer-box">
+            <h2>Liens utiles</h2>
+            <a href="#">Politique de confidentialité</a>
+            <a href="#">Conditions d'utilisation</a>
+            <a href="#">FAQ</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box">
+            <h2>Contact</h2>
+            <p><i class='bx bx-map'></i> Kindonou, Bénin</p>
+            <p><i class='bx bx-phone'></i> +229 66 90 34 09</p>
+            <p><i class='bx bx-envelope'></i> contact@mamabio.com</p>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
